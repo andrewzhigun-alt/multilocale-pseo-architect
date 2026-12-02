@@ -77,6 +77,6 @@ reciprocal hreflang tags, list any orphan pages, and output a 72-hour execution 
 | :--- | :--- | :--- |
 | [web-product-premortem](https://github.com/andrewzhigun-alt/web-product-premortem) | Pre-launch risk audit across SEO, UX, paywall, performance & billing | Live |
 | **multilocale-pseo-architect** | Multi-locale pSEO, 301 anti-cannibalization, `hreflang` & zero-orphan crawl | **Current** |
-| `rich-snippets-jsonld-scaler` | Scaling localized `Product` JSON-LD with EUR/USD offers & cluster reviews | Planned |
+| [rich-snippets-jsonld-scaler](https://github.com/andrewzhigun-alt/rich-snippets-jsonld-scaler) | Scaling localized `Product` JSON-LD with EUR/USD offers & cluster reviews | Live |
 | `local-market-competitor-benchmark` | Country-level competitor & keyword cluster research before locale launch | Planned |
 | `utility-saas-cro-auditor` | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Planned |
