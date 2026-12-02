@@ -79,4 +79,4 @@ reciprocal hreflang tags, list any orphan pages, and output a 72-hour execution 
 | **multilocale-pseo-architect** | Multi-locale pSEO, 301 anti-cannibalization, `hreflang` & zero-orphan crawl | **Current** |
 | [rich-snippets-jsonld-scaler](https://github.com/andrewzhigun-alt/rich-snippets-jsonld-scaler) | Scaling localized `Product` JSON-LD with EUR/USD offers & cluster reviews | Live |
 | [local-market-competitor-benchmark](https://github.com/andrewzhigun-alt/local-market-competitor-benchmark) | Country-level competitor & keyword cluster research before locale launch | Live |
-| `utility-saas-cro-auditor` | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Planned |
+| [utility-saas-cro-auditor](https://github.com/andrewzhigun-alt/utility-saas-cro-auditor) | Above-the-fold dropzone UX, pricing alignment & conversion optimization | Live |
